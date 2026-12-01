@@ -1,0 +1,72 @@
+﻿BangAudio(방오됴) 소프트웨어 사용권 계약 (프리웨어 라이선스)
+Copyright (c) 2026 BangAudio. All rights reserved.
+
+BangAudio는 가정용·상업용 구분 없이 누구나 완전히 무료로 사용할 수 있는
+오디오 편집기입니다. 이 프로그램을 설치하거나 사용하면 아래 내용에
+동의한 것으로 봅니다.
+
+1. 무료 사용
+  가. 개인, 가정, 기업, 관공서, 학교·교육기관 등 사용 장소와 목적에
+      관계없이 BangAudio를 무료로 사용할 수 있습니다.
+  나. 설치할 수 있는 컴퓨터 대수와 사용자 수에 제한이 없습니다.
+  다. 사용 기간 제한, 기능 제한, 워터마크, 유료 전환, 정품 인증이 없습니다.
+  라. BangAudio로 만든 소리의 권리는 만든 사람에게 있습니다. 상업용 작업에도
+      자유롭게 쓸 수 있습니다(작업에 넣은 다른 사람의 소재는 그 소재의
+      라이선스를 따릅니다).
+
+2. 광고와 개인정보
+  BangAudio는 광고를 표시하지 않으며, 사용자의 개인정보나 편집한 내용,
+  녹음한 소리를 외부로 전송하지 않습니다. 인터넷 연결을 사용하지 않습니다.
+  설정과 자동 저장 파일은 사용자의 컴퓨터
+  (Windows: %APPDATA%\BangAudio, macOS: ~/Library/Application Support/BangAudio)
+  에만 저장되고, 녹음한 파일은 프로젝트 폴더나 음악 폴더에 저장됩니다.
+
+3. 재배포
+  가. 설치 파일을 변경하지 않은 원본 그대로 무료로 재배포할 수 있습니다.
+      (웹사이트 게시, 사내 배포, 잡지·매체 부록 수록 등)
+  나. BangAudio 자체를 유료로 판매하거나, 다른 프로그램이나 악성 코드를
+      끼워 넣어 배포할 수 없습니다.
+  다. 재배포할 때 이 사용권 계약과 저작권 표시를 삭제하거나 변경할 수 없습니다.
+
+4. 저작권
+  BangAudio 프로그램과 그 디자인에 대한 저작권은 BangAudio 제작자에게
+  있습니다. 이 계약은 사용 권한을 부여하는 것이며 저작권을 양도하는 것이
+  아닙니다.
+
+5. 보증의 부인
+  BangAudio는 "있는 그대로" 제공됩니다. 제작자는 프로그램의 사용 또는
+  사용할 수 없음으로 인해 발생한 데이터 손실, 영업 손실 등 어떠한 직접·
+  간접 손해에 대해서도 책임지지 않습니다. 중요한 원본 소리는 따로 보관하세요.
+
+6. 함께 포함된 오픈소스 구성요소
+  BangAudio에는 아래 오픈소스 소프트웨어가 포함되어 있으며, 각 구성요소는
+  해당 라이선스를 따릅니다.
+  - Electron (MIT License)
+  - Chromium (BSD 등), FFmpeg (Electron에 포함된 LGPL 빌드)
+  - FFmpeg 9.0.2 실행 파일 ffmpeg·ffprobe (GNU LGPL) — https://ffmpeg.org
+    소리 파일 읽기와 내보내기에 씁니다. BangAudio 프로그램과 링크하지 않고
+    별도 프로세스로 실행하며, 설치 폴더의 resources/ffmpeg/ 폴더에 따로
+    들어 있어 사용자가 직접 빌드한 FFmpeg로 바꿔 쓸 수 있습니다.
+    GPL 구성요소와 nonfree 구성요소는 넣지 않은 빌드입니다.
+    · macOS: FFmpeg 9.0.2 소스(https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz)를
+      LGPL 2.1 이상 옵션으로 빌드하고 아래 라이브러리를 함께 넣은 것
+        LAME 3.100 (GNU LGPL) — MP3 내보내기, https://lame.sourceforge.io
+        libogg 1.3.6, libvorbis 1.3.7 (BSD) — OGG 내보내기, https://xiph.org
+        Opus 1.5.2 (BSD) — Opus 내보내기, https://opus-codec.org
+    · Windows: BtbN/FFmpeg-Builds의 win64-lgpl-shared n9.0.2 빌드(LGPL 3,
+      LAME·libvorbis·libopus 포함) https://github.com/BtbN/FFmpeg-Builds
+    빌드 옵션과 출처는 resources/ffmpeg/SOURCE.txt, 라이선스 원문은
+    resources/ffmpeg/LICENSE*.txt 에 있습니다.
+  - RNNoise (Xiph.Org, BSD 3-Clause) — 노이즈 제거 학습 모델
+    https://github.com/xiph/rnnoise
+    WebAssembly 빌드 @shiguredo/rnnoise-wasm (Apache License 2.0)
+    https://github.com/shiguredo/rnnoise-wasm
+  - Open-Unmix UMX-HQ (Inria, MIT License) — 음원 분리 학습 모델
+    https://github.com/sigsep/open-unmix-pytorch , 가중치 https://zenodo.org/records/3370489
+    원문: resources/models/LICENSE-open-unmix.txt
+  - ONNX Runtime Web (Microsoft, MIT License) — 학습 모델 실행
+    https://github.com/microsoft/onnxruntime
+  - Material Symbols 아이콘 (Google) — Apache License 2.0
+    https://github.com/google/material-design-icons
+  - 소리 처리(효과, 속도·음높이 바꾸기, 고전 방식 노이즈 제거)는 BangAudio가
+    직접 만든 코드이며 다른 라이브러리를 쓰지 않았습니다.
